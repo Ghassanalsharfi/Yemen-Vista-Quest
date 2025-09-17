@@ -1,0 +1,135 @@
+  * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #008a99, #004d56);
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #f0f9fa;
+        padding: 20px;
+      }
+
+      .login-container {
+        background-color: #e6f2f5;
+        color: #0d3b3f;
+        padding: 2.5rem;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        width: 100%;
+        max-width: 400px;
+      }
+
+      .login-container h2 {
+        text-align: center;
+        margin-bottom: 1.8rem;
+        font-weight: 900;
+        font-size: 2rem;
+        letter-spacing: 1.5px;
+        color: #007a86;
+      }
+
+      .form-group {
+        margin-bottom: 1.2rem;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+      }
+
+      input {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #007a86;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: border-color 0.3s ease;
+      }
+
+      input:focus {
+        border-color: #004d56;
+        outline: none;
+        box-shadow: 0 0 5px #00b8c4;
+      }
+
+      button {
+        width: 100%;
+        background-color: #007a86;
+        color: white;
+        font-weight: 700;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        margin-top: 0.5rem;
+      }
+
+      button:hover {
+        background-color: #004d56;
+      }
+
+      .links {
+        margin-top: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        text-align: center;
+        font-size: 0.95rem;
+      }
+
+      .links a {
+        color: #007a86;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .links a:hover {
+        text-decoration: underline;
+      }
+
+      #toast {
+        position: fixed;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #00b8c4;
+        color: #e6f2f5;
+        padding: 16px;
+        border-radius: 6px;
+        text-align: center;
+        z-index: 1000;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        visibility: hidden;
+        opacity: 0;
+        transition: all 0.3s ease;
+      }
+
+      #toast.show {
+        visibility: visible;
+        opacity: 1;
+        top: 30px;
+      }
+
+      @media (max-width: 480px) {
+        .login-container {
+          padding: 1.8rem;
+        }
+
+        .login-container h2 {
+          font-size: 1.8rem;
+        }
+
+        .links {
+          flex-direction: column;
+        }
+      }

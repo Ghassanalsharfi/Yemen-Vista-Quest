@@ -1,0 +1,141 @@
+ body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #e6f2f5;
+      color: #0d3b3f;
+      line-height: 1.6;
+      padding-top: 70px;
+    }
+
+    
+    nav.navbar {
+      background: #008a99;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, .15);
+    }
+
+    nav .navbar-brand {
+      font-weight: bold;
+      color: #fff !important;
+    }
+
+    nav .nav-link {
+      color: #dff6f7 !important;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    nav .nav-link:hover {
+      color: #ffd700 !important;
+    }
+
+    /* Header */
+    header {
+      background:  #008a99;
+      color: #f0f9fa;
+      padding: 3rem 1rem;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+      margin-bottom: 2rem;
+      border-radius: 12px;
+    }
+
+    /* Plans */
+    .plans {
+      max-width: 1000px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 0 1rem;
+    }
+
+    .plan-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 1.8rem 1.5rem;
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+    .plan-card:hover {
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+      transform: translateY(-5px);
+    }
+
+    .plan-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #008a99;
+      margin-bottom: 0.8rem;
+      text-align: center;
+    }
+
+    .plan-duration {
+      font-weight: 600;
+      color: #004d56;
+      margin-bottom: 1rem;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .plan-locations {
+      font-size: 1.05rem;
+      margin-bottom: 1.2rem;
+      color: #0d3b3f;
+      line-height: 1.4;
+    } 
+
+    .plan-cost {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #004d56;
+      text-align: center;
+      padding-top: 0.8rem;
+      border-top: 2px solid #00b8c4;
+    }
+
+    /* Custom Trip */
+    .custom-trip {
+      background-color: #dff6f7;
+      border: 2px solid #008a99;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.2rem;
+      color: #004d56;
+      margin: 2rem auto;
+      max-width: 900px;
+    }
+    .custom-trip a {
+      color: #008a99;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .custom-trip a:hover {
+      color: #004d56;
+    }
+
+    /* Footer */
+    footer {
+      background: #008a99;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 3rem;
+    }
+    .social-icons {
+      margin-bottom: 10px;
+    }
+    .social-icons a {
+      color: white;
+      margin: 0 10px;
+      font-size: 20px;
+      transition: 0.3s;
+    }
+    .social-icons a:hover {
+      color: #ffd700;
+    }

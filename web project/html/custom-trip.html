@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Own Trip - Yemen Vista Quest</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/custom-trip.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Vista Quest</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Our Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="trip-plans.html">Suggested Itinerary</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="ajaxFile/ajax.html">Season</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Plan Your Own Trip</h1>
+    <p>Customize your journey to explore Yemen as you wish</p>
+  </header>
+
+  <div class="intro-sect">
+    <h1>Tour Seasons</h1>
+    <p>Explore Yemen throughout the year</p>
+  </div>
+
+  <div class="intro-section">
+    <h1>Before You Manage Your Trips</h1>
+    <h2>Show the Weather You Like</h2>
+  </div>
+
+  <a href="ajaxFile/ajax.html" class="season-link">Show Season Details</a>
+
+  <main>
+    <form action="#" method="get" class="trip-form">
+      <label for="days">Number of Days:</label>
+      <input type="number" id="days" name="days" min="1" placeholder="Enter number of days" required>
+
+      <label for="cities">Preferred Cities to Visit:</label>
+      <textarea id="cities" name="cities" placeholder="Enter city names separated by commas" required></textarea>
+
+      <label for="notes">Additional Notes:</label>
+      <textarea id="notes" name="notes" placeholder="Any specific requests?"></textarea>
+
+      <button type="submit">Submit Plan</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Vista Quest. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="https://facebook.com"><i class="fab fa-facebook"></i></a>
+      <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com"><i class="fab fa-linkedin"></i></a>
+      <a href="https://youtube.com"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

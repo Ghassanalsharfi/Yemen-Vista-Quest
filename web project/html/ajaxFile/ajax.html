@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tourism Seasons</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <style>
+      /* Background */
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #008a99, #40b8b4, #41767c);
+        color: #fff;
+        overflow-x: hidden;
+      }
+
+      /* Navbar */
+      nav.navbar {
+        background: rgba(0, 138, 153, 0.8);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      nav .nav-link {
+        color: #e0f7f8 !important;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+      nav .nav-link:hover {
+        color: #fff !important;
+        text-shadow: 0 0 8px #00d4d8;
+        transform: scale(1.05);
+      }
+
+      /* Header */
+      header {
+        color: white;
+
+        text-align: center;
+        font-size: 3rem;
+        font-weight: 900;
+        letter-spacing: 2px;
+        margin: 2rem 0;
+      }
+
+      /* Buttons */
+      .btn-season {
+        margin: 1rem;
+        padding: 1rem 2rem;
+        font-size: 1.2rem;
+        font-weight: bold;
+        border: none;
+        border-radius: 50px;
+        color: white;
+        background: linear-gradient(135deg, #00b8c4, #008a99);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        transition: all 0.3s ease;
+        width: 220px;
+      }
+      .btn-season:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+        background: linear-gradient(135deg, #40e0d0, #00a3b4);
+      }
+
+      /* Modal */
+      .modal-content {
+        border-radius: 20px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.95);
+        color: #004d4d;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        animation: zoomIn 0.4s ease;
+      }
+      @keyframes zoomIn {
+        from {
+          transform: scale(0.7);
+          opacity: 0;
+        }
+        to {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+      .modal-header {
+        background: linear-gradient(135deg, #008a99, #40b8b4);
+        color: #fff;
+        font-weight: bold;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: 4rem;
+        background: linear-gradient(135deg, #008a99, #41767c);
+        color: #e0f7f8;
+        text-align: center;
+        padding: 20px;
+        font-size: 0.9rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      .social-icons a {
+        color: #e0f7f8;
+        margin: 0 12px;
+        font-size: 22px;
+        transition: 0.3s;
+      }
+      .social-icons a:hover {
+        color: #00e6e6;
+        transform: scale(1.2);
+        text-shadow: 0 0 8px #00f7ff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="../index.html">Vista Quest</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../services.html">Our Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../contact.html">Contact Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../ajaxFile/ajax.html">Season</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../login.html">Login</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header>✨ Tourism Seasons ✨</header>
+
+    <!-- Buttons -->
+    <div class="text-center">
+      <button
+        class="btn btn-season viewSeason"
+        data-id="spring"
+        data-bs-toggle="modal"
+        data-bs-target="#seasonModal"
+      >
+        🌸 Spring</button
+      ><br />
+      <button
+        class="btn btn-season viewSeason"
+        data-id="summer"
+        data-bs-toggle="modal"
+        data-bs-target="#seasonModal"
+      >
+        ☀️ Summer</button
+      ><br />
+      <button
+        class="btn btn-season viewSeason"
+        data-id="autumn"
+        data-bs-toggle="modal"
+        data-bs-target="#seasonModal"
+      >
+        🍂 Autumn</button
+      ><br />
+      <button
+        class="btn btn-season viewSeason"
+        data-id="winter"
+        data-bs-toggle="modal"
+        data-bs-target="#seasonModal"
+      >
+        ❄️ Winter
+      </button>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="seasonModal" tabindex="-1">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Season Details</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body" id="seasonDetails">⏳ Loading...</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Vista Quest. All Rights Reserved.</p>
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank"
+          ><i class="fab fa-facebook"></i
+        ></a>
+        <a href="https://twitter.com" target="_blank"
+          ><i class="fab fa-twitter"></i
+        ></a>
+        <a href="https://instagram.com" target="_blank"
+          ><i class="fab fa-instagram"></i
+        ></a>
+        <a href="https://linkedin.com" target="_blank"
+          ><i class="fab fa-linkedin"></i
+        ></a>
+        <a href="https://youtube.com" target="_blank"
+          ><i class="fab fa-youtube"></i
+        ></a>
+      </div>
+    </footer>
+    <!-- Scripts -->
+    <script>
+      $(".viewSeason").click(function () {
+        var season = $(this).data("id");
+        $("#seasonDetails").html("⏳ Loading...");
+        $("#seasonDetails").load(season + ".html");
+      });
+    </script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

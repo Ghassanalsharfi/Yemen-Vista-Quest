@@ -1,0 +1,68 @@
+   * { 
+    margin: 0;
+     padding: 0; 
+     box-sizing: border-box; 
+  }
+    body { font-family: Arial, sans-serif; 
+      background-color: #f9f9f9;
+       padding-top: 70px; }
+    
+    /* Navbar ثابت */
+    .navbar {
+      background:   #008a99 ;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+    .navbar .nav-link { color: white !important;
+       transition: color 0.3s; }
+    .navbar .nav-link:hover { color: #ffdd57 !important; }
+    
+    /* Header */
+    .header {
+      text-align: center;
+      padding: 50px 20px;
+      background: #00a3b4;
+      color: white;
+      margin-bottom: 30px;
+    }
+    
+    /* Services */
+    .service-card {
+      background: white;
+      border-radius: 10px;
+      padding: 30px 20px;
+      margin: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .service-card i {
+      font-size: 50px;
+      color: #0a9793;
+      margin-bottom: 15px;
+      transition: color 0.3s;
+    }
+    .service-card:hover i { color: #00b8c4; }
+    
+    /* Footer */
+    footer {
+      background: #00a3b4;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 40px;
+    }
+    .social-icons a {
+      color: white;
+      font-size: 20px;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+    .social-icons a:hover { color: #ffdd57; }

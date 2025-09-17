@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us - Yemen Vista Quest</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/contact.css">
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Vista Quest</a>
+          <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Our Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="trip-plans.html">Suggested Itinerary</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="custom-trip.html">custom-trip</a>
+            </li>
+         >
+              <a class="nav-link" href="ajaxFile/ajax.html">season</a>
+            </li>
+          <li class="nav-item">
+              <a class="nav-link" href="login.html">login</a>
+            </li>
+            <!-- <li class="nav-item">
+              <a class="nav-link" href="WOWSlider-master/sample/slider.html">More Photos</a>
+            </li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+  <header>Contact Us</header>
+
+  <form id="myform" action="#" method="get">
+    <div class="form-group">
+      <label for="name">Full Name</label>
+      <i class="fa-solid fa-user"></i>
+      <input type="text" id="name" name="name" placeholder="Your full name" required />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <i class="fa-solid fa-envelope"></i>
+      <input type="email" id="email" name="email" placeholder="Your email address" required />
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <i class="fa-solid fa-phone"></i>
+      <input type="text" id="phone" name="phone" placeholder="Your phone number" />
+    </div>
+
+    <div class="form-group">
+      <label for="message">Your Message</label>
+      <i class="fa-solid fa-comment"></i>
+      <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    </div>
+   <button type="submit" onclick="showToast()">
+Send Message        </button>
+        <div id="toast"></div>
+   </form>
+ <footer>
+    <p>&copy; 2025 Vista Quest. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+  <script  > function showToast(text, type) {
+      var x = document.getElementById("toast");
+      x.innerHTML = text;
+
+       x.className = "";
+      x.classList.add("show", type);
+
+      setTimeout(function () {
+        x.classList.remove("show", type);
+      }, 3000);
+    }
+
+    document.getElementById("myform").addEventListener("submit", function(e){
+      e.preventDefault();
+
+      let name = document.getElementById("name").value.trim();
+      let email = document.getElementById("email").value.trim();
+      let phone = document.getElementById("phone").value.trim();
+      let message = document.getElementById("message").value.trim();
+
+      if(name === "" || email === "" || message === ""){
+        showToast("⚠️ Please fill all required fields", "error");
+      } else {
+        showToast("✅ Your message was sent successfully", "success");
+       }
+    });
+      </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
